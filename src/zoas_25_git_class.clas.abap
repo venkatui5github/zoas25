@@ -1,0 +1,17 @@
+CLASS zoas_25_git_class DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+  methods get_data.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS zoas_25_git_class IMPLEMENTATION.
+method get_data.
+ENDMETHOD.
+ENDCLASS.
